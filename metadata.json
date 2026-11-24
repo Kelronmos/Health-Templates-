@@ -1,0 +1,6 @@
+{
+  "name": "PulseGrid | Real-Time Server Health & User Analytics",
+  "description": "High-performance full-stack dashboard for monitoring real-time server health and user analytics with Redis low-latency caching, customizable widgets, automated email alerts, RBAC, and historical query optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

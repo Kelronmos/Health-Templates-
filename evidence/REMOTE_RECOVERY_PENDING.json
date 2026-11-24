@@ -1,0 +1,31 @@
+{
+  "manifest_version": "2.0.0",
+  "generated_at": "2026-10-03T20:29:00Z",
+  "status": "RECOVERED_AND_VERIFIED",
+  "recovered_files": [
+    {
+      "path": "swi_v2/execution_integrity.py",
+      "description": "Governing SWI-V2 Execution Integrity Gate enforcing FLOW_BIND ∧ RUNTIME_MATCH ∧ HUMAN_AUTHORITY_BOUND ∧ AUTHORIZATION_VALID",
+      "status": "VERIFIED_ACTIVE",
+      "signatures_supported": ["positional", "keyword", "kwargs"]
+    },
+    {
+      "path": "test/adversarial/test_execution_integrity.py",
+      "description": "12-vector adversarial test suite testing shortcut denial (CACHE ≠ AUTHORITY, MATCH ≠ EXECUTE, PREVIOUS_APPROVAL ≠ CURRENT_AUTHORIZATION)",
+      "status": "VERIFIED_PASSING",
+      "test_count": 12,
+      "passing": 12,
+      "failing": 0
+    },
+    {
+      "path": "src/lib/integrityGate.ts",
+      "description": "TypeScript mirror of ExecutionIntegrityGate for frontend & Node full-stack integration",
+      "status": "VERIFIED_ACTIVE"
+    }
+  ],
+  "ci_recommendations": {
+    "action_id_argument_mismatch": "RESOLVED: check(), execute(), and recheck() accept action_id as either positional or keyword arguments with arbitrary kwargs",
+    "experimental_testpaths": "tests/experimental/cek_alignment_monitor/ is decoupled from main collection; archive to prevent drift",
+    "workflow_deduplication": "Single test run configured in CI workflow to eliminate redundant test passes"
+  }
+}
